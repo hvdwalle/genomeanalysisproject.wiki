@@ -39,3 +39,7 @@ Genome analysis
 
 # Goals and hypothesis?
 The goal is to assemble the genome of this specific bacteria and look if it has specifical adaptations by looking at the RNA and proteomic level on two batches of bacteria: some have been continuously in present of ferrous iron and others growing on culture containing chalcopyrite. 
+
+# Analysis
+
+# General thoughts, discusssions and speculation
