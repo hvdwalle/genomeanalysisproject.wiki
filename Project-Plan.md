@@ -1,3 +1,5 @@
+
+
 ● What is the aim of your project? What question(s) do you want to answer with your research? 
 
 Assemble the genome to see the strategic adaptations for this bacteria in this specific drastic environment and see how it can be used in biomining (applied research for biomining). 
