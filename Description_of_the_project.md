@@ -26,17 +26,16 @@ As written in the student manual, we might not know that in advance, but we have
 
 Genome analysis
 1. data:
-> --raw_data
-> --trimmed_data
-> --other data
-analysis**:
---genome_assembly
---structural_annotation
--**code**:
---collecting_data
---genome_assembly
---structural_annotation
-
+    1.1. raw_data
+    1.2. trimmed_data
+    1.3. other_data
+2. analysis:
+    2.1. genome_assembly
+    2.2. structural_annotation
+3. code:
+    3.1. collecting_data
+    3.2. genome_assembly
+    3.3. structural_annotation
 
 # Goals and hypothesis?
-
+The goal is to assemble the genome of this specific bacteria and look if it has specifical adaptations by looking at the RNA and proteomic level on two batches of bacteria: some have been continuously in present of ferrous iron and others growing on culture containing chalcopyrite. 
