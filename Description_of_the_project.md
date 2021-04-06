@@ -17,6 +17,7 @@ NB: in the paper and the student manual, the softwares used or recommandated are
  ● What is the time frame for your project? Can you define some time checkpoints for when you should have finished certain analyses? When do you need to have finished running all the softwares so you can start to analyze the data?
 
 15/04 and 4/5 are two big important deadlines (genome analysis and RNA Mapping) where we need to show what we have done to the TA. Note that some programs need 8 hours to be run!!!
+24/05 is the deadlines for the GitHub wiki and the slides uploaded on studentportalen
 
 ● What types of data will you be handling? How much space do you need in order to store the data? 
 
